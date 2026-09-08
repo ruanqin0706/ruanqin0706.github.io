@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Qin Ruan — personal academic website.">
+  <meta name="theme-color" content="#f4f1ea">
+  <title>Qin Ruan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="assets/images/hope-meadow.png" as="image">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Qin Ruan, home">QR</a>
+    <nav class="nav" aria-label="Main navigation">
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="work/index.html">Work</a>
+        <a href="writing/index.html">Writing</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <button class="theme-button" type="button" aria-label="Switch color theme">
+      <span aria-hidden="true">◐</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-kicker reveal">Research · Ideas · Impact</div>
+      <h1 id="hero-title" class="reveal">Qin<br><em>Ruan</em></h1>
+      <div class="hero-footer reveal">
+        <div class="hero-copy">
+          <p class="hero-intro">A personal home for research, selected work, and ideas worth sharing.</p>
+          <p class="hero-motto">Keep exploring. Stay curious.</p>
+        </div>
+        <a class="round-link" href="#about" aria-label="Continue to about section">↓</a>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <p class="section-label">01 / About</p>
+      <div class="section-content">
+        <h2 id="about-title">Curious about the systems we build—and the people they serve.</h2>
+        <div class="copy-columns">
+          <p>This website is being shaped into a concise record of my research, projects, and professional journey.</p>
+          <p class="muted">A confirmed biography, current role, research interests, and downloadable CV will be added here next.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <p class="section-label">02 / Contact</p>
+      <h2 id="contact-title">Let’s start a<br><em>conversation.</em></h2>
+      <p class="contact-note">Contact details and profile links will be added once confirmed.</p>
+      <div class="contact-links" aria-label="Profile links">
+        <span>Email</span><span>Google Scholar</span><span>GitHub</span><span>LinkedIn</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Qin Ruan</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
