@@ -67,6 +67,25 @@ button { color: inherit; font: inherit; }
 .section-label { margin: .6rem 0; color: var(--muted); }
 .section-content > h2, .section-heading-row h2, .writing h2 { margin: 0; max-width: 13ch; font: 400 clamp(2.8rem, 6vw, 6rem)/.98 var(--display); letter-spacing: -.035em; }
 .copy-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 5rem; max-width: 54rem; font-size: 1.02rem; line-height: 1.7; }
+/* About: retain the editorial grid while bringing the research identity forward. */
+.about { scroll-margin-top: 78px; }
+.about .section-content > h2 { max-width: 19ch; font-size: clamp(2.8rem, 5.2vw, 5.2rem); line-height: 1.04; }
+.about-journey a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.about-journey a:hover { color: var(--accent); }
+.about-journey a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.about .about-journey { margin-top: 3rem; gap: 2.75rem; }
+.about-heading { margin: 0 0 1rem; font-size: .875rem; line-height: 1.5; font-weight: 500; color: var(--muted); }
+.about-journey p { margin: 0 0 1.2rem; }
+.about-journey p:last-child { margin-bottom: 0; }
+.about-details { display: grid; grid-template-columns: 1fr 1fr; gap: 2.75rem; margin-top: 3rem; padding-top: 1.75rem; border-top: 1px solid var(--line); font-size: 1rem; line-height: 1.7; }
+.about-details p { margin: 0; }
+.about-interests { list-style: none; margin: 0; padding: 0; }
+.about-cv { display: inline-block; margin-top: 1.25rem; padding-block: .25rem; text-decoration: underline; text-underline-offset: .3em; }
+.about-cv:hover { color: var(--accent); }
+@media (max-width: 760px) {
+  .about { scroll-margin-top: 66px; }
+  .about .about-journey, .about-details { grid-template-columns: 1fr; gap: 2rem; }
+}
 .muted { color: var(--muted); }
 .section-heading-row { display: flex; justify-content: space-between; align-items: end; gap: 2rem; margin-bottom: 4rem; }
 .section-heading-row > p { max-width: 22rem; line-height: 1.6; }
@@ -81,7 +100,9 @@ button { color: inherit; font: inherit; }
 
 .contact { padding: clamp(7rem, 14vw, 12rem) clamp(1.25rem, 7vw, 8rem) 5rem; border-top: 1px solid var(--line); }
 .contact h2 { margin: 3rem 0; font: 400 clamp(4.2rem, 11vw, 10rem)/.78 var(--display); letter-spacing: -.055em; }
-.contact-note { max-width: 31rem; color: var(--muted); line-height: 1.65; }
+.contact-note { max-width: 46rem; color: var(--muted); line-height: 1.65; }
+.contact-opportunities { color: var(--ink); font-weight: 600; }
+.contact-opportunities-highlight { color: var(--accent); }
 .contact-links { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; }
 footer { display: flex; justify-content: space-between; padding: 2rem clamp(1.25rem, 7vw, 8rem); font-size: .75rem; color: var(--muted); }
 
